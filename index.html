@@ -1238,25 +1238,16 @@ const vBounds = v => vGeo(v) ? L.latLngBounds(v.linea || v.multi.flat()) : null;
 function attivaSez(v){ catOn[v.stato][vcat(v)]=true; sincronizza(); }
 /* immagini delle schede: foto di oggi e render illustrativi */
 const IMG = DATI.img||{};
-/* versione a pacchetti (artefatto e copia locale): le immagini stanno in img/pNN.js, caricati al primo uso */
-const PACK = window.PACCHI||null, VUOTA='data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7', attesa={};
-window.IMM = window.IMM||{};
-function srcImm(k){
-  if(!PACK) return `img/${k}.webp`; if(IMM[k]) return 'data:image/webp;base64,'+IMM[k];
-  const n=PACK[k]; if(n===undefined) return VUOTA;
-  if(!attesa[n]){ const sc=document.createElement('script'); attesa[n]=sc; sc.src=`img/p${String(n).padStart(2,'0')}.js`;
-    sc.onload=()=>document.querySelectorAll('.gal[data-k] .gi img').forEach(im=>{ const q=im.closest('.gal').dataset.k; if(PACK[q]===n && IMM[q]) im.src='data:image/webp;base64,'+IMM[q]; });
-    sc.onerror=()=>{ delete attesa[n]; sc.remove(); document.querySelectorAll('.gal[data-k]').forEach(f=>{ if(PACK[f.dataset.k]===n) f.hidden=true; }); }; document.head.append(sc); }
-  return VUOTA;
-}
+/* artefatto e copia locale: più schede in un solo foglio, FOGLI[k]=[foglio, prima posizione, posizioni nel foglio]; sul sito un file per scheda */
+const FOGLI = window.FOGLI||null, pos = k => FOGLI && FOGLI[k];
 function galleria(k,opt){
   const im=IMG[k]; if(!im) return ''; const {nome='',es=true,uff=null}=opt||{}; const v=[];
   const ren = es ? 'Come potrebbe diventare' : 'Come potrebbe essere';
   if(im.f) v.push(['f','Oggi',`Foto: <a href="${esc(im.f[3])}" target="_blank" rel="noopener">${esc(im.f[0])}</a>${im.f[4]?', '+im.f[4]:''} · ${im.f[2]?`<a href="${esc(im.f[2])}" target="_blank" rel="noopener">${esc(im.f[1])}</a>`:esc(im.f[1])}`]);
   if(im.r) v.push(['r',ren,'Render illustrativo di questa mappa, non un progetto ufficiale. Edifici e strade attorno da OpenStreetMap.']);
   if(im.i) v.push(['i','Banchina','Render illustrativo di questa mappa: finiture e arredi sono un\'ipotesi.']);
-  const t0=v[0]; const tabs = v.length>1 ? `<div class="gt" role="group" aria-label="Immagini di ${esc(nome)}">${v.map((x,i)=>`<button type="button" data-g="${x[0]}" data-j="${i}" aria-pressed="${!i}">${x[1]}</button>`).join('')}</div>` : '';
-  return `<figure class="gal" data-k="${k}"><button type="button" class="gi" data-zoom aria-label="Ingrandisci l'immagine"><img src="${srcImm(k)}" style="--n:${v.length};--j:0" alt="${esc(t0[1])}: ${esc(nome)}" onerror="this.closest('figure').hidden=true"></button>${tabs}${v.map((x,i)=>`<figcaption data-c="${x[0]}"${i?' hidden':''}>${x.length&&v.length===1?`<b>${x[1]}.</b> `:''}${x[2]}</figcaption>`).join('')}${uff?`<p class="uff"><a href="${uff}" target="_blank" rel="noopener">Immagini ufficiali del progetto</a></p>`:''}</figure>`;
+  const t0=v[0], p=pos(k), j0=p?p[1]:0; const tabs = v.length>1 ? `<div class="gt" role="group" aria-label="Immagini di ${esc(nome)}">${v.map((x,i)=>`<button type="button" data-g="${x[0]}" data-j="${j0+i}" aria-pressed="${!i}">${x[1]}</button>`).join('')}</div>` : '';
+  return `<figure class="gal" data-k="${k}"><button type="button" class="gi" data-zoom aria-label="Ingrandisci l'immagine"><img src="img/${p?p[0]:k}.webp" style="--n:${p?p[2]:v.length};--j:${j0}" alt="${esc(t0[1])}: ${esc(nome)}" onerror="this.closest('figure').hidden=true"></button>${tabs}${v.map((x,i)=>`<figcaption data-c="${x[0]}"${i?' hidden':''}>${x.length&&v.length===1?`<b>${x[1]}.</b> `:''}${x[2]}</figcaption>`).join('')}${uff?`<p class="uff"><a href="${uff}" target="_blank" rel="noopener">Immagini ufficiali del progetto</a></p>`:''}</figure>`;
 }
 document.addEventListener('click',e=>{
   const b=e.target.closest('.gal [data-g]');
