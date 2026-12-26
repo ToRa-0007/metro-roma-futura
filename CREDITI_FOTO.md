@@ -189,3 +189,8 @@ Foto da Wikimedia Commons, ritagliate e ridotte. Ogni immagine resta sotto la li
 | Vitinia | CAPTAIN RAJU, 2021 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [file](https://commons.wikimedia.org/wiki/File:Vitinia_railway_station_in_2021.03.jpg) |
 | Vittorio Emanuele | Chabe01, 2021 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [file](https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_Station_M%C3%A9tro_Vittorio_Emanuele_Piazza_Vittorio_Emanuele_-_Rome_(IT62)_-_2021-08-29_-_1.jpg) |
 | Zagarolo | Guybrush Threepwood, 2017 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [file](https://commons.wikimedia.org/wiki/File:Zagarolo.jpeg) |
+
+## Vista satellite e render
+
+- Ortofoto AGEA 2023, caricate dal servizio del [GeoPortale AgEA](https://geoportale.agea.gov.it), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- Interno del terminal di Ciampino: elaborazione di una foto di Isriya Paireepairit, [CC BY-NC 2.0](https://www.flickr.com/photos/isriya/2944878724), modificata.
