@@ -28,7 +28,7 @@ Funzioni: scenari (Oggi / In arrivo / Piani / Tutto), filtri per stato e tipo, b
 - Fermate proposte collocate con analisi del tessuto urbano (OpenFreeMap), quote altimetriche (Copernicus via Open-Meteo) e immagini satellitari (Esri).
 - Fotografie: Wikimedia Commons, con autore e licenza in ogni scheda e in [CREDITI_FOTO.md](CREDITI_FOTO.md).
 - Render: creati per questa mappa con Blender. Edifici, strade, verde e binari attorno alle fermate vengono da OpenStreetMap; l'architettura è un'ipotesi e non riproduce i progetti ufficiali.
-- Dati aggiornati al 22 dicembre 2026.
+- Dati aggiornati al 27 dicembre 2026.
 - `rete_dati.json`: tutti i dati della mappa in formato aperto.
 
 Le proposte non sono progetti ufficiali e le posizioni delle fermate non ufficiali sono indicative. Segnalazioni ed errori: apri una *issue*.

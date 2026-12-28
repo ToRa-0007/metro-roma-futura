@@ -65,7 +65,7 @@ Foto da Wikimedia Commons, ritagliate e ridotte. Ogni immagine resta sotto la li
 | Garbatella | Blackcat, 2015 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [file](https://commons.wikimedia.org/wiki/File:Roma_-_Metro_B_Garbatella_ingresso.jpg) |
 | Gardenie | Aenigma1976, 2015 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [file](https://commons.wikimedia.org/wiki/File:METRO_C_Roma_Gardenie_Atrio.JPG) |
 | Gemelli | Philatelicus, 2010 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [file](https://commons.wikimedia.org/wiki/File:Stazione_di_Gemelli.jpg) |
-| Giardinetti | Metagross97, 2014 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [file](https://commons.wikimedia.org/wiki/File:Facciata_stazione_Giardinetti.jpg) |
+| Giardinetti | Coudamcstolly, 2015 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [file](https://commons.wikimedia.org/wiki/File:Giardinetti_Metro_C.JPG) |
 | Giulio Agricola | CAPTAIN RAJU, 2023 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [file](https://commons.wikimedia.org/wiki/File:Giulio_Agricola_Metro_A_Station_in_2023.01.jpg) |
 | Graniti | Guybrush Threepwood, 2014 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [file](https://commons.wikimedia.org/wiki/File:Stazione_di_Graniti.JPEG) |
 | Grottarossa | Guybrush Threepwood, 2019 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [file](https://commons.wikimedia.org/wiki/File:Grottarossa_station.jpg) |
@@ -73,7 +73,6 @@ Foto da Wikimedia Commons, ritagliate e ridotte. Ogni immagine resta sotto la li
 | Ipogeo degli Ottavi | Originally uploaded by Giggiggio76 (Transferred by Friedrich, 2011 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [file](https://commons.wikimedia.org/wiki/File:Ipogeo_stazione.JPG) |
 | Jonio | Daniele.Brundu, 2015 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [file](https://commons.wikimedia.org/wiki/File:Jonio_station_(line_B,_Rome)_-_Entry.jpg) |
 | La Celsa | Guybrush Threepwood, 2017 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [file](https://commons.wikimedia.org/wiki/File:Roma_-_stazione_di_La_Celsa_-_vista_notturna.jpg) |
-| La Giustiniana | indeciso42 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [file](https://commons.wikimedia.org/wiki/File:Giustinianasta.jpg) |
 | La Rustica Città | Nicholas Gemini, 2012 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [file](https://commons.wikimedia.org/wiki/File:La_rustica_citt%C3%A0.JPG) |
 | La Rustica UIR | Nicholas Gemini, 2012 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [file](https://commons.wikimedia.org/wiki/File:Stazione_ferroviaria%22La_Rustica_U.I.R.%22_04.JPG) |
 | La Storta | Trainspotting Italy, 2019 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [file](https://commons.wikimedia.org/wiki/File:E464.jpg) |
@@ -123,7 +122,7 @@ Foto da Wikimedia Commons, ritagliate e ridotte. Ogni immagine resta sotto la li
 | Piazza dei Cinquecento (Termini) | Luca Lindholm, 2025 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [file](https://commons.wikimedia.org/wiki/File:Piazza_dei_Cinquecento_(Rome)_-_2025_restyling_(4_of_8).jpg) |
 | Pietralata | CAPTAIN RAJU, 2021 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [file](https://commons.wikimedia.org/wiki/File:Pietralata_Metro_B_Station_in_2021.01.jpg) |
 | Pigneto | Aenigma1976, 2015 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [file](https://commons.wikimedia.org/wiki/File:METRO_C_Roma_Pigneto_Atrio.JPG) |
-| Piramide | Blackcat, 2018 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [file](https://commons.wikimedia.org/wiki/File:Roma_Lido_staz_San_Paolo.jpg) |
+| Piramide | CAPTAIN RAJU, 2018 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [file](https://commons.wikimedia.org/wiki/File:Piramide_Metro_B_Station_in_2018.02.jpg) |
 | Policlinico | Nicholas Gemini, 2012 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [file](https://commons.wikimedia.org/wiki/File:Policlinico_entrance.jpg) |
 | Pomezia–Santa Palomba | CAPTAIN RAJU, 2016 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [file](https://commons.wikimedia.org/wiki/File:Pomezia_railway_station.19.jpg) |
 | Ponte Galeria | Guybrush Threepwood, 2019 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [file](https://commons.wikimedia.org/wiki/File:PonteGaleria.jpg) |
@@ -147,7 +146,7 @@ Foto da Wikimedia Commons, ritagliate e ridotte. Ogni immagine resta sotto la li
 | Roma Trastevere | Marmolada48, 2024 | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [file](https://commons.wikimedia.org/wiki/File:Stazione_di_Roma_Trastevere_Marzo_2024.jpg) |
 | Roma Tuscolana | Blackcat, 2019 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [file](https://commons.wikimedia.org/wiki/File:Roma_FS_Tuscolana_esterno.jpg) |
 | Sacrofano | Manny Mannheimer, 2021 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [file](https://commons.wikimedia.org/wiki/File:Stazione_di_Sacrofano.jpg) |
-| San Filippo Neri | Mario1952, 2008 | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) | [file](https://commons.wikimedia.org/wiki/File:Stazione_San_Filippo_Neri_001.jpg) |
+| San Filippo Neri | Mario1952, ritocco di Luigi Chiesa, 2008 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [file](https://commons.wikimedia.org/wiki/File:Stazione_San_Filippo_Neri_001_edit.jpg) |
 | San Giovanni | Guybrush Threepwood, 2017 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [file](https://commons.wikimedia.org/wiki/File:San_Giovanni_(line_C_platform).jpg) |
 | Sant'Agnese/Annibaliano | Nick-D, 2013 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [file](https://commons.wikimedia.org/wiki/File:Southbound_platform_at_Sant%27Agnese-Annibaliano_station_in_November_2013.JPG) |
 | Santa Maria del Soccorso | Nicholas Frisardi, 2014 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [file](https://commons.wikimedia.org/wiki/File:Entrance_of_underground_-_panoramio.jpg) |
@@ -173,11 +172,11 @@ Foto da Wikimedia Commons, ritagliate e ridotte. Ogni immagine resta sotto la li
 | Torre Maura | Coudamcstolly, 2015 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [file](https://commons.wikimedia.org/wiki/File:Torre_Maura_Metro_C.JPG) |
 | Torre Spaccata | Nicholas Gemini, 2016 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [file](https://commons.wikimedia.org/wiki/File:Metropolitana_di_Roma_linea_C_-_Torre_Spaccata_01.jpg) |
 | Torrenova | Livioandronico2013, 2014 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [file](https://commons.wikimedia.org/wiki/File:Station_of_Line_C_Metro_in_Rome_Torrenova.jpg) |
-| Torricola | Mentnafunangann | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [file](https://commons.wikimedia.org/wiki/File:Stazione_di_Torricola.jpg) |
-| Tram 14: Termini–Viale Togliatti | Kurt Rasmussen, 1990 | Attribution | [file](https://commons.wikimedia.org/wiki/File:Roma--rom-atac-versuchsfahrten-821362.jpg) |
+| Torricola | Falk2, 2025 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [file](https://commons.wikimedia.org/wiki/File:L06_947_Bf_Torricola,_2464_648.jpg) |
+| Tram 14: Termini–Viale Togliatti | Robot8A, 2023 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [file](https://commons.wikimedia.org/wiki/File:Rome_Jul_2023_16_24_27_752000.jpeg) |
 | Tram 19: Piazza dei Gerani–Piazza Risorgimento | Falk2, 2000 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [file](https://commons.wikimedia.org/wiki/File:14_588_Piazza_del_Risorgimento,_ET_9123.jpg) |
 | Tram 2: Flaminio–Piazza Mancini | Valerio171006, 2022 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [file](https://commons.wikimedia.org/wiki/File:ATAC_Cityway_2_9242.jpg) |
-| Tram 5: Termini–Piazza dei Gerani | Kurt Rasmussen, 1989 | Attribution | [file](https://commons.wikimedia.org/wiki/File:Roma--rom-atac-sl-856939.jpg) |
+| Tram 5: Termini–Piazza dei Gerani | Chabe01, 2021 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [file](https://commons.wikimedia.org/wiki/File:Rame_Tramway_Via_Farini_-_Rome_(IT62)_-_2021-08-30_-_2.jpg) |
 | Tram 8: Casaletto–Piazza Venezia | giokai421, 1999 | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [file](https://commons.wikimedia.org/wiki/File:3303-Tram_Socimi_T8000_nd.jpg) |
 | Valle Aurelia | Nenea hartia, 2025 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [file](https://commons.wikimedia.org/wiki/File:Valle_Aurelia_train_station.02.jpg) |
 | Valmontone | Inspector Brakko at Italian Wikipedia, 2011 | Public domain | [file](https://commons.wikimedia.org/wiki/File:Stazione_di_Valmontone.jpg) |
